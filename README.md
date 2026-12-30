@@ -8,7 +8,7 @@ I build agentic AI systems, RAG pipelines, MCP servers and 3D web experiences.
 
 ## Projects
 
-- [Level Up at SRM](https://srm-redesign-one.vercel.app): a playable concept redesign of SRM's website, with a 3D campus to walk
+- [Level Up at SRM](https://srm-redesign-one.vercel.app): a playable concept redesign of SRM's website, with a 3D campus to walk (team project, lead developer)
 - [Aegis](https://aegis-playground.vercel.app): a security checker for AI agents, built as an MCP server (team project)
 - [Wholdit](https://shreyascode11.github.io/Wholdit/): a free Mac menu bar app that names what is holding a drive, file or port
 - [Domain](https://domain-indol-nine.vercel.app): a 3D platformer that teaches web development
